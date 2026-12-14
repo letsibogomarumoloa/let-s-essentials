@@ -1,383 +1,448 @@
 
 /* =========================================================
    LET'S ESSENTIALS
-   Services JavaScript
-   File: assets/js/services.js
+   Booking JavaScript
+   File: assets/js/booking.js
    ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
     "use strict";
 
     /* =====================================================
-       1. ELEMENT SELECTION
+       1. CONFIGURATION
        ===================================================== */
 
-    const serviceFilters = document.querySelector(
-        ".service-filters"
+    const WHATSAPP_NUMBER = "26777044869";
+
+    const SERVICE_PRICES = {
+        "ceramic-coating": "P2,500",
+        "full-violet": "P850 – P1,500",
+        "small-car-wash": "P80",
+        "engine-cleaning": "P350",
+        "glazing": "P600 – P1,200",
+        "interior-steaming": "P380",
+        "headlight-restoration": "P380",
+        "polish-wax-car-wash": "P350",
+        "large-bus-wash": "P200",
+        "7-seater-wash": "P120",
+        "sprinter-wash": "P150",
+        "shoe-wash": "P60",
+        "carpet-wash": "P150 – P300",
+        "monthly-subscription": "P250 – P800",
+        "van-suv-wash": "P120"
+    };
+
+    const SERVICE_NAMES = {
+        "ceramic-coating": "Ceramic Coating",
+        "full-violet": "Full Violet",
+        "small-car-wash": "Small Car Wash",
+        "engine-cleaning": "Engine Cleaning",
+        "glazing": "Glazing",
+        "interior-steaming": "Interior Steaming",
+        "headlight-restoration": "Headlight Restoration",
+        "polish-wax-car-wash": "Polish Wax + Car Wash",
+        "large-bus-wash": "Large Bus Wash",
+        "7-seater-wash": "7-Seater Wash",
+        "sprinter-wash": "Sprinter Wash",
+        "shoe-wash": "Shoe Wash",
+        "carpet-wash": "Carpet Wash",
+        "monthly-subscription": "Monthly Subscription",
+        "van-suv-wash": "Van & SUV Wash"
+    };
+
+
+    /* =====================================================
+       2. FORM ELEMENTS
+       ===================================================== */
+
+    const bookingForm = document.getElementById(
+        "bookingForm"
     );
 
-    const filterButtons = document.querySelectorAll(
-        ".service-filter"
+    if (!bookingForm) return;
+
+    const serviceSelect = document.getElementById(
+        "bookingService"
     );
 
-    const serviceCards = document.querySelectorAll(
-        ".service-card"
+    const vehicleInput = document.getElementById(
+        "bookingVehicle"
     );
 
-    const serviceCategories = document.querySelectorAll(
-        ".service-category"
+    const customerName = document.getElementById(
+        "bookingName"
     );
 
-    if (
-        !serviceFilters &&
-        filterButtons.length === 0 &&
-        serviceCards.length === 0
-    ) {
-        return;
+    const customerPhone = document.getElementById(
+        "bookingPhone"
+    );
+
+    const preferredDate = document.getElementById(
+        "bookingDate"
+    );
+
+    const preferredTime = document.getElementById(
+        "bookingTime"
+    );
+
+    const addressInput = document.getElementById(
+        "houseCallAddress"
+    );
+
+    const addressGroup = document.getElementById(
+        "houseCallAddressGroup"
+    );
+
+    const notesInput = document.getElementById(
+        "bookingNotes"
+    );
+
+    const submitButton = bookingForm.querySelector(
+        '[type="submit"]'
+    );
+
+
+    /* =====================================================
+       3. SERVICE NAME AND PRICE DISPLAY
+       ===================================================== */
+
+    const servicePriceDisplay = document.getElementById(
+        "bookingServicePrice"
+    );
+
+    const updateServicePrice = () => {
+
+        if (!serviceSelect || !servicePriceDisplay) return;
+
+        const selectedService = serviceSelect.value;
+
+        servicePriceDisplay.textContent =
+            SERVICE_PRICES[selectedService]
+                ? `Starting price / price range: ${SERVICE_PRICES[selectedService]}`
+                : "Price will be confirmed by Let's Essentials.";
+
+    };
+
+    if (serviceSelect) {
+        serviceSelect.addEventListener(
+            "change",
+            updateServicePrice
+        );
     }
 
 
     /* =====================================================
-       2. SERVICE FILTERING
+       4. AUTOMATIC SERVICE SELECTION
        ===================================================== */
 
-    const normalizeCategory = value => {
-        return String(value || "")
+    const urlParameters = new URLSearchParams(
+        window.location.search
+    );
+
+    const requestedService = urlParameters.get("service");
+
+    if (serviceSelect && requestedService) {
+
+        const normalizedService = requestedService
             .trim()
-            .toLowerCase()
-            .replace(/\s+/g, "-");
-    };
+            .toLowerCase();
 
-    const cardMatchesFilter = (card, selectedFilter) => {
+        const matchingOption = Array.from(
+            serviceSelect.options
+        ).find(option => {
 
-        if (
-            selectedFilter === "all" ||
-            selectedFilter === "*"
-        ) {
-            return true;
-        }
-
-        const cardCategories = (
-            card.dataset.category || ""
-        )
-            .split(",")
-            .map(category => normalizeCategory(category));
-
-        return cardCategories.includes(selectedFilter);
-
-    };
-
-    const filterServices = selectedFilter => {
-
-        const filter = normalizeCategory(selectedFilter);
-
-        serviceCards.forEach(card => {
-
-            const shouldShow = cardMatchesFilter(
-                card,
-                filter
-            );
-
-            card.hidden = !shouldShow;
-
-            card.setAttribute(
-                "aria-hidden",
-                String(!shouldShow)
+            return (
+                option.value.toLowerCase() === normalizedService
             );
 
         });
 
-        // Hide category sections when they contain no visible cards.
-        serviceCategories.forEach(section => {
-
-            const sectionCards = Array.from(
-                section.querySelectorAll(".service-card")
-            );
-
-            const hasVisibleCards = sectionCards.some(
-                card => !card.hidden
-            );
-
-            section.hidden = !hasVisibleCards;
-
-        });
-
-        // Update active filter button.
-        filterButtons.forEach(button => {
-
-            const buttonFilter = normalizeCategory(
-                button.dataset.filter
-            );
-
-            const isActive = buttonFilter === filter;
-
-            button.classList.toggle(
-                "active",
-                isActive
-            );
-
-            button.setAttribute(
-                "aria-pressed",
-                String(isActive)
-            );
-
-        });
-
-        // Update result count, if the HTML includes it.
-        const resultCount = document.getElementById(
-            "serviceResultCount"
-        );
-
-        if (resultCount) {
-
-            const visibleCount = Array.from(
-                serviceCards
-            ).filter(card => !card.hidden).length;
-
-            resultCount.textContent =
-                `${visibleCount} ${visibleCount === 1 ? "service" : "services"} found`;
-
+        if (matchingOption) {
+            serviceSelect.value = matchingOption.value;
+            updateServicePrice();
         }
 
-        // Show an empty-state message if one exists.
-        const emptyMessage = document.getElementById(
-            "noServicesFound"
-        );
-
-        if (emptyMessage) {
-
-            const visibleCount = Array.from(
-                serviceCards
-            ).filter(card => !card.hidden).length;
-
-            emptyMessage.hidden = visibleCount !== 0;
-
-        }
-
-    };
+    }
 
 
     /* =====================================================
-       3. FILTER BUTTON EVENTS
+       5. BOOKING METHOD
        ===================================================== */
 
-    filterButtons.forEach(button => {
-
-        button.addEventListener("click", () => {
-
-            const selectedFilter = button.dataset.filter;
-
-            if (!selectedFilter) return;
-
-            filterServices(selectedFilter);
-
-        });
-
-    });
-
-
-    /* =====================================================
-       4. INITIAL FILTER STATE
-       ===================================================== */
-
-    const initiallyActiveButton = document.querySelector(
-        ".service-filter.active"
+    const bookingOptions = document.querySelectorAll(
+        ".booking-option input"
     );
 
-    const initialFilter = initiallyActiveButton
-        ? initiallyActiveButton.dataset.filter || "all"
-        : "all";
+    const getBookingMethod = () => {
 
-    filterServices(initialFilter);
+        const selectedOption = bookingForm.querySelector(
+            'input[name="bookingMethod"]:checked'
+        );
+
+        return selectedOption
+            ? selectedOption.value
+            : "drop-off";
+
+    };
+
+    const updateBookingMethod = () => {
+
+        if (!addressGroup) return;
+
+        const isHouseCall =
+            getBookingMethod() === "house-call";
+
+        addressGroup.hidden = !isHouseCall;
+
+        if (addressInput) {
+
+            addressInput.required = isHouseCall;
+
+            if (!isHouseCall) {
+                addressInput.value = "";
+            }
+
+        }
+
+    };
+
+    bookingOptions.forEach(option => {
+
+        option.addEventListener(
+            "change",
+            updateBookingMethod
+        );
+
+    });
+
+    updateBookingMethod();
 
 
     /* =====================================================
-       5. SERVICE CATEGORY NAVIGATION
+       6. DATE VALIDATION
        ===================================================== */
 
-    document.querySelectorAll(
-        "[data-service-target]"
-    ).forEach(link => {
+    if (preferredDate) {
 
-        link.addEventListener("click", event => {
+        const today = new Date();
 
-            const targetId = link.dataset.serviceTarget;
+        const localYear = today.getFullYear();
 
-            if (!targetId) return;
+        const localMonth = String(
+            today.getMonth() + 1
+        ).padStart(2, "0");
 
-            const targetSection = document.getElementById(
-                targetId
-            );
+        const localDay = String(
+            today.getDate()
+        ).padStart(2, "0");
 
-            if (!targetSection) return;
+        const localDate =
+            `${localYear}-${localMonth}-${localDay}`;
 
-            event.preventDefault();
+        preferredDate.min = localDate;
 
-            // Make sure the target section is visible.
-            targetSection.hidden = false;
+    }
 
-            targetSection.scrollIntoView({
-                behavior: window.matchMedia(
-                    "(prefers-reduced-motion: reduce)"
-                ).matches ? "auto" : "smooth",
-                block: "start"
-            });
+
+    /* =====================================================
+       7. PHONE NUMBER VALIDATION
+       ===================================================== */
+
+    if (customerPhone) {
+
+        customerPhone.addEventListener("input", () => {
+
+            customerPhone.setCustomValidity("");
 
         });
+
+        customerPhone.addEventListener("blur", () => {
+
+            const phone = customerPhone.value.trim();
+
+            if (!phone) return;
+
+            const cleanedPhone = phone.replace(
+                /[\s()+-]/g,
+                ""
+            );
+
+            const validPhone =
+                /^\d{7,15}$/.test(cleanedPhone);
+
+            customerPhone.setCustomValidity(
+                validPhone
+                    ? ""
+                    : "Please enter a valid phone number."
+            );
+
+        });
+
+    }
+
+
+    /* =====================================================
+       8. FORM SUBMISSION
+       ===================================================== */
+
+    bookingForm.addEventListener("submit", event => {
+
+        event.preventDefault();
+
+        if (!bookingForm.reportValidity()) {
+            return;
+        }
+
+        const selectedService = serviceSelect
+            ? serviceSelect.value
+            : "";
+
+        const serviceName =
+            SERVICE_NAMES[selectedService] ||
+            serviceSelect?.selectedOptions[0]?.textContent.trim() ||
+            selectedService ||
+            "Service not specified";
+
+        const servicePrice =
+            SERVICE_PRICES[selectedService] ||
+            "To be confirmed";
+
+        const name = customerName?.value.trim() || "";
+
+        const phone = customerPhone?.value.trim() || "";
+
+        const vehicle = vehicleInput?.value.trim() || "";
+
+        const date = preferredDate?.value || "";
+
+        const time = preferredTime?.value || "";
+
+        const bookingMethod = getBookingMethod();
+
+        const address =
+            bookingMethod === "house-call"
+                ? addressInput?.value.trim() || ""
+                : "Not applicable — customer will drop off.";
+
+        const notes = notesInput?.value.trim() ||
+            "No additional details.";
+
+        const formattedDate = date
+            ? new Date(`${date}T00:00:00`).toLocaleDateString(
+                "en-GB",
+                {
+                    day: "2-digit",
+                    month: "long",
+                    year: "numeric"
+                }
+            )
+            : "Not specified";
+
+        const formattedTime = time || "To be discussed";
+
+        const methodLabel =
+            bookingMethod === "house-call"
+                ? "House Call"
+                : "Drop-off";
+
+        const message = [
+            "LET'S ESSENTIALS — BOOKING REQUEST",
+            "--------------------------------",
+            "",
+            "Hello Let's Essentials!",
+            "",
+            "I would like to request a booking.",
+            "",
+            "CUSTOMER DETAILS",
+            `Name: ${name}`,
+            `Phone: ${phone}`,
+            "",
+            "SERVICE DETAILS",
+            `Service: ${serviceName}`,
+            `Listed Price: ${servicePrice}`,
+            `Vehicle / Item: ${vehicle || "Not specified"}`,
+            "",
+            "BOOKING DETAILS",
+            `Preferred Date: ${formattedDate}`,
+            `Preferred Time: ${formattedTime}`,
+            `Booking Method: ${methodLabel}`,
+            `Address: ${address}`,
+            "",
+            "ADDITIONAL NOTES",
+            notes,
+            "",
+            "Please confirm availability and the final price.",
+            "",
+            "I understand this is a booking request and is not confirmed until Let's Essentials responds.",
+            "",
+            "Thank you!"
+        ].join("\n");
+
+        const whatsappURL =
+            `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+        // Open WhatsApp with the completed booking request.
+        const whatsappWindow = window.open(
+            whatsappURL,
+            "_blank",
+            "noopener,noreferrer"
+        );
+
+        // Give feedback if the browser blocks the new tab.
+        if (!whatsappWindow) {
+
+            const fallbackMessage = document.getElementById(
+                "bookingFallbackMessage"
+            );
+
+            if (fallbackMessage) {
+                fallbackMessage.hidden = false;
+            }
+
+            return;
+        }
 
     });
 
 
     /* =====================================================
-       6. SERVICE CARD INTERACTIONS
+       9. FORM RESET
        ===================================================== */
 
-    serviceCards.forEach(card => {
-
-        card.addEventListener("click", event => {
-
-            const clickedElement = event.target;
-
-            if (
-                clickedElement.closest("a") ||
-                clickedElement.closest("button")
-            ) {
-                return;
-            }
-
-            const bookingLink = card.querySelector(
-                'a[href*="booking.html"]'
-            );
-
-            if (bookingLink) {
-                window.location.href = bookingLink.href;
-            }
-
-        });
-
-    });
-
-
-    /* =====================================================
-       7. BOOKING LINK SERVICE DETAILS
-       ===================================================== */
-
-    document.querySelectorAll(
-        ".service-card a[href*='booking.html']"
-    ).forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            const card = link.closest(".service-card");
-
-            if (!card) return;
-
-            const serviceName = card.querySelector(
-                ".service-card-title, h3"
-            );
-
-            if (serviceName) {
-
-                link.setAttribute(
-                    "aria-label",
-                    `Book ${serviceName.textContent.trim()}`
-                );
-
-            }
-
-        });
-
-    });
-
-
-    /* =====================================================
-       8. SERVICE SEARCH
-       ===================================================== */
-
-    const serviceSearch = document.getElementById(
-        "serviceSearch"
+    const resetButton = document.getElementById(
+        "resetBookingForm"
     );
 
-    if (serviceSearch) {
+    if (resetButton) {
 
-        serviceSearch.addEventListener("input", () => {
+        resetButton.addEventListener("click", () => {
 
-            const searchTerm = serviceSearch.value
-                .trim()
-                .toLowerCase();
+            window.setTimeout(() => {
 
-            let visibleCount = 0;
+                updateBookingMethod();
 
-            serviceCards.forEach(card => {
+                updateServicePrice();
 
-                const searchableText = card.textContent
-                    .toLowerCase();
+                if (preferredDate) {
 
-                const matchesSearch =
-                    searchableText.includes(searchTerm);
+                    const today = new Date();
 
-                const activeFilterButton =
-                    document.querySelector(
-                        ".service-filter.active"
-                    );
+                    const year = today.getFullYear();
 
-                const activeFilter = activeFilterButton
-                    ? normalizeCategory(
-                        activeFilterButton.dataset.filter
-                    )
-                    : "all";
+                    const month = String(
+                        today.getMonth() + 1
+                    ).padStart(2, "0");
 
-                const matchesFilter = cardMatchesFilter(
-                    card,
-                    activeFilter
-                );
+                    const day = String(
+                        today.getDate()
+                    ).padStart(2, "0");
 
-                const shouldShow =
-                    matchesSearch && matchesFilter;
+                    preferredDate.min =
+                        `${year}-${month}-${day}`;
 
-                card.hidden = !shouldShow;
-
-                card.setAttribute(
-                    "aria-hidden",
-                    String(!shouldShow)
-                );
-
-                if (shouldShow) {
-                    visibleCount++;
                 }
 
-            });
-
-            serviceCategories.forEach(section => {
-
-                const sectionCards = Array.from(
-                    section.querySelectorAll(".service-card")
-                );
-
-                section.hidden = !sectionCards.some(
-                    card => !card.hidden
-                );
-
-            });
-
-            const resultCount = document.getElementById(
-                "serviceResultCount"
-            );
-
-            if (resultCount) {
-
-                resultCount.textContent =
-                    `${visibleCount} ${visibleCount === 1 ? "service" : "services"} found`;
-
-            }
-
-            const emptyMessage = document.getElementById(
-                "noServicesFound"
-            );
-
-            if (emptyMessage) {
-                emptyMessage.hidden = visibleCount !== 0;
-            }
+            }, 0);
 
         });
 
@@ -385,69 +450,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /* =====================================================
-       9. CLEAR SEARCH
+       10. INITIALIZE BOOKING PAGE
        ===================================================== */
 
-    const clearSearchButton = document.getElementById(
-        "clearServiceSearch"
-    );
+    updateBookingMethod();
 
-    if (clearSearchButton && serviceSearch) {
-
-        clearSearchButton.addEventListener("click", () => {
-
-            serviceSearch.value = "";
-
-            serviceSearch.dispatchEvent(
-                new Event("input", {
-                    bubbles: true
-                })
-            );
-
-            serviceSearch.focus();
-
-        });
-
-    }
+    updateServicePrice();
 
 
     /* =====================================================
-       10. SERVICE BOOKING SHORTCUTS
-       ===================================================== */
-
-    document.querySelectorAll(
-        "[data-book-service]"
-    ).forEach(button => {
-
-        button.addEventListener("click", () => {
-
-            const service = button.dataset.bookService;
-
-            if (!service) return;
-
-            const bookingUrl = new URL(
-                "booking.html",
-                window.location.href
-            );
-
-            bookingUrl.searchParams.set(
-                "service",
-                service
-            );
-
-            window.location.href = bookingUrl.href;
-
-        });
-
-    });
-
-
-    /* =====================================================
-       11. INITIALIZE SERVICE PAGE
+       11. CONSOLE BRANDING
        ===================================================== */
 
     console.info(
-        "%cLET'S ESSENTIALS — SERVICES",
+        "%cLET'S ESSENTIALS — BOOKING",
         "font-size: 15px; font-weight: bold; letter-spacing: 3px;"
     );
 
