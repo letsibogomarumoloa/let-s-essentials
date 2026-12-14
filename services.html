@@ -1,0 +1,964 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services | Let's Essentials</title>
+    <meta name="description" content="Explore premium vehicle detailing, car washing, shoe care and carpet cleaning services by Let's Essentials in Botswana.">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/services.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <span class="loader-logo">LET'S ESSENTIALS</span>
+            <span class="loader-line"></span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+
+            <a href="index.html" class="brand-logo">
+                <span class="brand-name">LET'S ESSENTIALS</span>
+                <span class="brand-tagline">THE ART OF EXCELLENCE</span>
+            </a>
+
+            <button
+                class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNavigation"
+                type="button"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="mainNavigation">
+                <a href="index.html">Home</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="products.html">Products</a>
+                <a href="booking.html">Book Now</a>
+                <a href="index.html#contact" class="nav-contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- SERVICES HERO -->
+        <section class="page-hero services-hero">
+            <div class="page-hero-background">
+                <img
+                    src="assets/images/service-ceramic-coating.jpg"
+                    alt="Premium vehicle detailing"
+                >
+            </div>
+
+            <div class="page-hero-overlay"></div>
+
+            <div class="container page-hero-content reveal">
+                <span class="eyebrow">THE LET'S ESSENTIALS EXPERIENCE</span>
+
+                <h1>
+                    Excellence in<br>
+                    <span>Every Detail.</span>
+                </h1>
+
+                <p>
+                    Discover a collection of carefully delivered services
+                    designed to restore, refine and elevate the things
+                    that matter to you.
+                </p>
+
+                <a href="#service-catalogue" class="btn btn-primary">
+                    Explore Our Services
+                </a>
+            </div>
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="section services-introduction">
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+                    <span class="eyebrow">MORE THAN A SERVICE</span>
+
+                    <h2>
+                        Quality is not an option.<br>
+                        <span>It's our standard.</span>
+                    </h2>
+
+                    <p>
+                        From premium automotive detailing to everyday
+                        care essentials, we approach every service with
+                        precision, consistency and attention to detail.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICE CATEGORY NAVIGATION -->
+        <section class="service-navigation-section" id="service-catalogue">
+            <div class="container">
+
+                <div class="service-catalogue-heading reveal">
+                    <div>
+                        <span class="eyebrow">OUR COLLECTION</span>
+                        <h2>Explore the Services</h2>
+                    </div>
+
+                    <p>
+                        Find the right service for your needs.
+                    </p>
+                </div>
+
+                <div class="service-filters reveal" role="group" aria-label="Filter services">
+
+                    <button
+                        type="button"
+                        class="service-filter active"
+                        data-filter="all"
+                        aria-pressed="true"
+                    >
+                        All Services
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-filter="detailing"
+                        aria-pressed="false"
+                    >
+                        Detailing
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-filter="vehicle-wash"
+                        aria-pressed="false"
+                    >
+                        Vehicle Wash
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-filter="shoe-care"
+                        aria-pressed="false"
+                    >
+                        Shoe Care
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-filter="carpet-care"
+                        aria-pressed="false"
+                    >
+                        Carpet Care
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-filter="subscriptions"
+                        aria-pressed="false"
+                    >
+                        Subscriptions
+                    </button>
+
+                </div>
+
+
+                <!-- AUTOMOTIVE DETAILING -->
+                <section class="service-category reveal" id="auto-care">
+
+                    <div class="service-category-heading">
+                        <div>
+                            <span class="eyebrow">01 / AUTOMOTIVE</span>
+                            <h3>Premium Detailing</h3>
+                            <p>
+                                A refined approach to vehicle restoration,
+                                protection and presentation.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-grid">
+
+                        <article class="service-card" data-category="detailing" id="ceramic-coating">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-ceramic-coating.jpg"
+                                    alt="Professional ceramic coating on a vehicle"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">01</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">PAINT PROTECTION</span>
+
+                                <h4>Ceramic Coating</h4>
+
+                                <p>
+                                    Enhance your vehicle's appearance with
+                                    a protective coating designed to support
+                                    gloss, shine and easier maintenance.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P2,500</span>
+
+                                    <a href="booking.html?service=ceramic-coating" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="detailing">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Professional vehicle cleaning"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">02</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">COMPLETE CARE</span>
+
+                                <h4>Full Violet</h4>
+
+                                <p>
+                                    A comprehensive vehicle care service
+                                    for a refreshed, cleaner and more
+                                    refined overall appearance.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P850–P1,500</span>
+
+                                    <a href="booking.html?service=full-violet" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="detailing">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-ceramic-coating.jpg"
+                                    alt="Vehicle engine detailing"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">03</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">ENGINE CARE</span>
+
+                                <h4>Engine Cleaning</h4>
+
+                                <p>
+                                    Carefully clean the engine bay to
+                                    remove accumulated dirt and improve
+                                    the overall presentation.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P350</span>
+
+                                    <a href="booking.html?service=engine-cleaning" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="detailing">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-ceramic-coating.jpg"
+                                    alt="Vehicle exterior glazing treatment"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">04</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">EXTERIOR FINISH</span>
+
+                                <h4>Glazing</h4>
+
+                                <p>
+                                    Give your vehicle's exterior a
+                                    refreshed finish with a dedicated
+                                    glazing treatment.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P600–P1,200</span>
+
+                                    <a href="booking.html?service=glazing" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="detailing">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Interior vehicle cleaning"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">05</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">INTERIOR CARE</span>
+
+                                <h4>Interior Steaming</h4>
+
+                                <p>
+                                    Refresh your vehicle's interior with
+                                    a steaming service focused on
+                                    cleaning and revitalising surfaces.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P380</span>
+
+                                    <a href="booking.html?service=interior-steaming" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="detailing">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Restored vehicle headlights"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">06</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">RESTORATION</span>
+
+                                <h4>Headlight Restoration</h4>
+
+                                <p>
+                                    Improve the appearance of dull,
+                                    cloudy headlights through a
+                                    dedicated restoration service.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P380</span>
+
+                                    <a href="booking.html?service=headlight-restoration" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="detailing">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-ceramic-coating.jpg"
+                                    alt="Polished vehicle exterior"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">07</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">POLISH & FINISH</span>
+
+                                <h4>Polish Wax + Car Wash</h4>
+
+                                <p>
+                                    Combine a vehicle wash with a
+                                    polishing wax treatment for a
+                                    cleaner, more refined finish.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P350</span>
+
+                                    <a href="booking.html?service=polish-wax-car-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </div>
+                </section>
+
+
+                <!-- VEHICLE WASH -->
+                <section class="service-category reveal" id="vehicle-wash">
+
+                    <div class="service-category-heading">
+                        <div>
+                            <span class="eyebrow">02 / VEHICLE CARE</span>
+                            <h3>Vehicle Wash</h3>
+                            <p>
+                                Everyday vehicle care, delivered with
+                                attention to detail.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-grid">
+
+                        <article class="service-card" data-category="vehicle-wash">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Small car being washed"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">08</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">STANDARD WASH</span>
+
+                                <h4>Small Car Wash</h4>
+
+                                <p>
+                                    A dedicated wash service for smaller
+                                    vehicles, keeping your car clean
+                                    and presentable.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P80</span>
+
+                                    <a href="booking.html?service=small-car-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="vehicle-wash">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Large bus cleaning"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">09</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">LARGE VEHICLES</span>
+
+                                <h4>Large Bus Wash</h4>
+
+                                <p>
+                                    Vehicle washing for larger buses
+                                    that require additional attention
+                                    and cleaning space.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P200</span>
+
+                                    <a href="booking.html?service=large-bus-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="vehicle-wash">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Seven seater vehicle"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">10</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">FAMILY VEHICLES</span>
+
+                                <h4>7-Seater Wash</h4>
+
+                                <p>
+                                    A vehicle wash service designed
+                                    for seven-seater vehicles.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P120</span>
+
+                                    <a href="booking.html?service=7-seater-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="vehicle-wash">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Sprinter vehicle"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">11</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">COMMERCIAL VEHICLES</span>
+
+                                <h4>Sprinter Wash</h4>
+
+                                <p>
+                                    Dedicated washing for Sprinter
+                                    vehicles, helping maintain a clean
+                                    and professional appearance.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P150</span>
+
+                                    <a href="booking.html?service=sprinter-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+
+                        <article class="service-card" data-category="vehicle-wash">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-car-wash.jpg"
+                                    alt="Van and SUV vehicle wash"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">12</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">UTILITY VEHICLES</span>
+
+                                <h4>Van & SUV Wash</h4>
+
+                                <p>
+                                    A dedicated wash service for vans
+                                    and SUVs, tailored to larger
+                                    vehicle body styles.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P120</span>
+
+                                    <a href="booking.html?service=van-suv-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </div>
+                </section>
+
+
+                <!-- SHOE CARE -->
+                <section class="service-category reveal" id="shoe-care">
+
+                    <div class="service-category-heading">
+                        <div>
+                            <span class="eyebrow">03 / PERSONAL CARE</span>
+                            <h3>Shoe Care</h3>
+                            <p>
+                                Because presentation extends beyond
+                                what you drive.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-grid">
+
+                        <article class="service-card" data-category="shoe-care">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/service-shoe-care.jpg"
+                                    alt="Cleaned and refreshed footwear"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">13</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">FOOTWEAR CARE</span>
+
+                                <h4>Shoe Wash</h4>
+
+                                <p>
+                                    Give your footwear some attention
+                                    with a dedicated cleaning service
+                                    to refresh its appearance.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P60</span>
+
+                                    <a href="booking.html?service=shoe-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </div>
+                </section>
+
+
+                <!-- CARPET CARE -->
+                <section class="service-category reveal" id="carpet-care">
+
+                    <div class="service-category-heading">
+                        <div>
+                            <span class="eyebrow">04 / HOME & INTERIOR</span>
+                            <h3>Carpet Care</h3>
+                            <p>
+                                Refresh your spaces with dedicated
+                                carpet cleaning.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-grid">
+
+                        <article class="service-card" data-category="carpet-care">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/collection-carpet-care.jpg"
+                                    alt="Clean carpet interior"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">14</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">DEEP CLEANING</span>
+
+                                <h4>Carpet Wash</h4>
+
+                                <p>
+                                    A dedicated carpet cleaning service
+                                    to help remove accumulated dirt
+                                    and refresh your carpets.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P150–P300</span>
+
+                                    <a href="booking.html?service=carpet-wash" class="text-link">
+                                        Book Service <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </div>
+                </section>
+
+
+                <!-- SUBSCRIPTIONS -->
+                <section class="service-category subscription-category reveal" id="subscriptions">
+
+                    <div class="service-category-heading">
+                        <div>
+                            <span class="eyebrow">05 / EXCLUSIVE VALUE</span>
+                            <h3>Monthly Subscriptions</h3>
+                            <p>
+                                Consistent care through a monthly
+                                service arrangement.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="services-grid">
+
+                        <article class="service-card subscription-card" data-category="subscriptions">
+
+                            <div class="service-card-image">
+                                <img
+                                    src="assets/images/collection-membership.jpg"
+                                    alt="Premium vehicle care membership"
+                                    loading="lazy"
+                                >
+                                <span class="service-number">15</span>
+                            </div>
+
+                            <div class="service-card-content">
+                                <span class="service-category-label">MEMBERSHIP EXPERIENCE</span>
+
+                                <h4>Monthly Subscription</h4>
+
+                                <p>
+                                    Enjoy a monthly vehicle care
+                                    arrangement with pricing based
+                                    on your selected package and
+                                    service requirements.
+                                </p>
+
+                                <div class="service-card-bottom">
+                                    <span class="service-price">P250–P800</span>
+
+                                    <a href="booking.html?service=monthly-subscription" class="text-link">
+                                        Enquire Now <span>↗</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICE NOTE -->
+        <section class="section service-note-section">
+            <div class="container">
+
+                <div class="service-note reveal">
+                    <div class="service-note-content">
+                        <span class="eyebrow">A NOTE ON PRICING</span>
+
+                        <h2>Every detail<br><span>deserves attention.</span></h2>
+
+                        <p>
+                            Prices displayed are in Botswana pula (BWP).
+                            Services with price ranges may vary depending
+                            on the vehicle, item size or service
+                            requirements. Contact us for confirmation
+                            before booking.
+                        </p>
+
+                        <a href="booking.html" class="btn btn-primary">
+                            Make an Enquiry
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BOOKING CTA -->
+        <section class="section booking-cta-section">
+            <div class="container">
+
+                <div class="booking-cta reveal">
+                    <span class="eyebrow">YOUR NEXT EXPERIENCE STARTS HERE</span>
+
+                    <h2>
+                        Ready for a little<br>
+                        <span>extraordinary?</span>
+                    </h2>
+
+                    <p>
+                        Choose your service and let us take care
+                        of the details.
+                    </p>
+
+                    <div class="booking-cta-actions">
+                        <a href="booking.html" class="btn btn-primary">
+                            Book an Appointment
+                        </a>
+
+                        <a
+                            href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20would%20like%20to%20enquire%20about%20your%20services."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline"
+                        >
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+                    <a href="index.html" class="brand-logo">
+                        <span class="brand-name">LET'S ESSENTIALS</span>
+                        <span class="brand-tagline">THE ART OF EXCELLENCE</span>
+                    </a>
+
+                    <p>
+                        Elevating everyday essentials through
+                        quality, precision and exceptional care.
+                    </p>
+                </div>
+
+
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="products.html">Products</a>
+                    <a href="booking.html">Book Now</a>
+                </div>
+
+
+                <div class="footer-column">
+                    <h4>Our Services</h4>
+                    <a href="services.html#auto-care">Automotive Detailing</a>
+                    <a href="services.html#vehicle-wash">Vehicle Wash</a>
+                    <a href="services.html#shoe-care">Shoe Care</a>
+                    <a href="services.html#carpet-care">Carpet Care</a>
+                    <a href="services.html#subscriptions">Subscriptions</a>
+                </div>
+
+
+                <div class="footer-column">
+                    <h4>Get in Touch</h4>
+
+                    <a
+                        href="https://wa.me/26777044869"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        +267 770 44869
+                    </a>
+
+                    <a href="mailto:letsibogomarumoloa@gmail.com">
+                        Email Us
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Instagram
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>
+                    © <span id="currentYear"></span> Let's Essentials.
+                    All rights reserved.
+                </p>
+
+                <p>Designed for excellence.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+        href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20would%20like%20to%20make%20an%20enquiry."
+        class="floating-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Let's Essentials on WhatsApp"
+    >
+        <span class="whatsapp-icon">✆</span>
+    </a>
+
+
+</body>
+</html>
