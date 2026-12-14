@@ -1,0 +1,698 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Products | Let's Essentials</title>
+    <meta name="description" content="Explore the Let's Essentials product collection, including iPhones and other lifestyle and everyday essentials.">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/products.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <span class="loader-logo">LET'S ESSENTIALS</span>
+            <span class="loader-line"></span>
+        </div>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+
+            <a href="index.html" class="brand-logo">
+                <span class="brand-name">LET'S ESSENTIALS</span>
+                <span class="brand-tagline">THE ART OF EXCELLENCE</span>
+            </a>
+
+            <button
+                class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNavigation"
+                type="button"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="mainNavigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="booking.html">Book Now</a>
+                <a href="index.html#contact" class="nav-contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- PRODUCTS HERO -->
+        <section class="page-hero products-hero">
+
+            <div class="page-hero-background">
+                <img
+                    src="assets/images/product-spotlight.jpg"
+                    alt="Premium product collection"
+                >
+            </div>
+
+            <div class="page-hero-overlay"></div>
+
+            <div class="container page-hero-content reveal">
+
+                <span class="eyebrow">THE ESSENTIALS COLLECTION</span>
+
+                <h1>
+                    Curated for<br>
+                    <span>Everyday Excellence.</span>
+                </h1>
+
+                <p>
+                    Discover products that complement your lifestyle.
+                    From technology to everyday essentials,
+                    find something worth having.
+                </p>
+
+                <a href="#product-catalogue" class="btn btn-primary">
+                    Explore Collection
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="section products-introduction">
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <span class="eyebrow">A DIFFERENT KIND OF COLLECTION</span>
+
+                    <h2>
+                        More than products.<br>
+                        <span>It's about the experience.</span>
+                    </h2>
+
+                    <p>
+                        We believe in making quality accessible.
+                        Explore our featured collection and enquire
+                        about products that meet your needs.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FEATURED PRODUCT -->
+        <section class="section featured-product-section">
+
+            <div class="container">
+
+                <div class="featured-product reveal">
+
+                    <div class="featured-product-image">
+                        <img
+                            src="assets/images/product-spotlight.jpg"
+                            alt="Featured Let's Essentials product"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="featured-product-content">
+
+                        <span class="eyebrow">THE FEATURED COLLECTION</span>
+
+                        <h2>
+                            Technology meets<br>
+                            <span>everyday living.</span>
+                        </h2>
+
+                        <p>
+                            Explore our selection of smartphones
+                            and other carefully sourced products.
+                            Contact our team for current availability,
+                            specifications and pricing.
+                        </p>
+
+                        <a
+                            href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20would%20like%20to%20enquire%20about%20your%20featured%20products."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary"
+                        >
+                            Enquire on WhatsApp
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCT CATALOGUE -->
+        <section class="section product-catalogue-section" id="product-catalogue">
+
+            <div class="container">
+
+                <div class="service-catalogue-heading reveal">
+
+                    <div>
+                        <span class="eyebrow">DISCOVER THE COLLECTION</span>
+                        <h2>Our Products</h2>
+                    </div>
+
+                    <p>
+                        Browse our product categories and enquire
+                        about availability.
+                    </p>
+
+                </div>
+
+
+                <!-- PRODUCT FILTERS -->
+                <div class="service-filters product-filters reveal" role="group" aria-label="Filter products">
+
+                    <button
+                        type="button"
+                        class="service-filter active"
+                        data-product-filter="all"
+                        aria-pressed="true"
+                    >
+                        All Products
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-product-filter="smartphones"
+                        aria-pressed="false"
+                    >
+                        Smartphones
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-product-filter="accessories"
+                        aria-pressed="false"
+                    >
+                        Accessories
+                    </button>
+
+                    <button
+                        type="button"
+                        class="service-filter"
+                        data-product-filter="other"
+                        aria-pressed="false"
+                    >
+                        Other Products
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT GRID -->
+                <div class="products-grid">
+
+
+                    <!-- IPHONE COLLECTION -->
+                    <article class="product-card reveal" data-product-category="smartphones">
+
+                        <div class="product-card-image">
+
+                            <span class="product-badge">SMARTPHONES</span>
+
+                            <img
+                                src="assets/images/product-spotlight.jpg"
+                                alt="iPhone collection"
+                                loading="lazy"
+                            >
+
+                            <span class="product-image-overlay"></span>
+
+                        </div>
+
+                        <div class="product-card-content">
+
+                            <span class="product-category-label">APPLE COLLECTION</span>
+
+                            <h3>Apple iPhones</h3>
+
+                            <p>
+                                Explore our iPhone collection.
+                                Enquire about different models,
+                                storage capacities and available colours.
+                            </p>
+
+                            <div class="product-card-bottom">
+
+                                <span class="product-price">Enquire for Price</span>
+
+                                <button
+                                    type="button"
+                                    class="text-link product-enquire-button"
+                                    data-product-name="Apple iPhones"
+                                >
+                                    Enquire <span>↗</span>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SMARTPHONE ACCESSORIES -->
+                    <article class="product-card reveal" data-product-category="accessories">
+
+                        <div class="product-card-image">
+
+                            <span class="product-badge">ACCESSORIES</span>
+
+                            <img
+                                src="assets/images/product-spotlight.jpg"
+                                alt="Smartphone accessories"
+                                loading="lazy"
+                            >
+
+                            <span class="product-image-overlay"></span>
+
+                        </div>
+
+                        <div class="product-card-content">
+
+                            <span class="product-category-label">TECH ESSENTIALS</span>
+
+                            <h3>Phone Accessories</h3>
+
+                            <p>
+                                Enquire about phone accessories
+                                and everyday technology essentials.
+                            </p>
+
+                            <div class="product-card-bottom">
+
+                                <span class="product-price">Enquire for Price</span>
+
+                                <button
+                                    type="button"
+                                    class="text-link product-enquire-button"
+                                    data-product-name="Phone Accessories"
+                                >
+                                    Enquire <span>↗</span>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- OTHER PRODUCTS -->
+                    <article class="product-card reveal" data-product-category="other">
+
+                        <div class="product-card-image">
+
+                            <span class="product-badge">MORE TO DISCOVER</span>
+
+                            <img
+                                src="assets/images/product-spotlight.jpg"
+                                alt="Other available products"
+                                loading="lazy"
+                            >
+
+                            <span class="product-image-overlay"></span>
+
+                        </div>
+
+                        <div class="product-card-content">
+
+                            <span class="product-category-label">EVERYDAY ESSENTIALS</span>
+
+                            <h3>Other Products</h3>
+
+                            <p>
+                                Looking for something specific?
+                                Contact us to enquire about other
+                                products and sourcing possibilities.
+                            </p>
+
+                            <div class="product-card-bottom">
+
+                                <span class="product-price">Enquire for Price</span>
+
+                                <button
+                                    type="button"
+                                    class="text-link product-enquire-button"
+                                    data-product-name="Other Products"
+                                >
+                                    Enquire <span>↗</span>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- EMPTY FILTER STATE -->
+                <div class="product-empty-state" id="productEmptyState" hidden>
+
+                    <h3>No products in this category yet.</h3>
+
+                    <p>
+                        Contact us to enquire about available products.
+                    </p>
+
+                    <a
+                        href="https://wa.me/26777044869"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-link"
+                    >
+                        Contact Us <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCT ENQUIRY MODAL -->
+        <div
+            class="product-enquiry-modal"
+            id="productEnquiryModal"
+            aria-hidden="true"
+        >
+
+            <div class="product-modal-backdrop" data-modal-close></div>
+
+            <div
+                class="product-modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="productModalTitle"
+            >
+
+                <button
+                    type="button"
+                    class="product-modal-close"
+                    id="productModalClose"
+                    aria-label="Close enquiry window"
+                >
+                    ×
+                </button>
+
+                <span class="eyebrow">LET'S TALK PRODUCTS</span>
+
+                <h2 id="productModalTitle">
+                    Product Enquiry
+                </h2>
+
+                <p>
+                    Tell us what you're interested in and we'll
+                    help you with availability and pricing.
+                </p>
+
+                <form id="productEnquiryForm">
+
+                    <div class="form-group">
+                        <label for="enquiryProduct">Selected Product</label>
+
+                        <input
+                            type="text"
+                            id="enquiryProduct"
+                            name="product"
+                            readonly
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="enquiryName">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="enquiryName"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="enquiryDetails">What would you like to know?</label>
+
+                        <textarea
+                            id="enquiryDetails"
+                            name="details"
+                            rows="4"
+                            placeholder="E.g. iPhone model, storage capacity, colour or any other requirements..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Continue to WhatsApp
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT SOURCING SECTION -->
+        <section class="section product-sourcing-section">
+
+            <div class="container">
+
+                <div class="product-sourcing-content reveal">
+
+                    <div class="product-sourcing-text">
+
+                        <span class="eyebrow">CAN'T FIND WHAT YOU'RE LOOKING FOR?</span>
+
+                        <h2>
+                            Tell us what<br>
+                            <span>you have in mind.</span>
+                        </h2>
+
+                        <p>
+                            Our product collection is not limited to
+                            what you see here. Get in touch with us
+                            about a specific product you're looking for.
+                        </p>
+
+                        <a
+                            href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20am%20looking%20for%20a%20specific%20product%20and%20would%20like%20to%20enquire."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary"
+                        >
+                            Request a Product
+                        </a>
+
+                    </div>
+
+                    <div class="product-sourcing-image">
+                        <img
+                            src="assets/images/product-spotlight.jpg"
+                            alt="Let's Essentials product collection"
+                            loading="lazy"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="section booking-cta-section">
+
+            <div class="container">
+
+                <div class="booking-cta reveal">
+
+                    <span class="eyebrow">THE NEXT ESSENTIAL IS YOURS</span>
+
+                    <h2>
+                        Find what<br>
+                        <span>fits your lifestyle.</span>
+                    </h2>
+
+                    <p>
+                        Reach out to our team for product enquiries,
+                        availability and personalised assistance.
+                    </p>
+
+                    <div class="booking-cta-actions">
+
+                        <a
+                            href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20would%20like%20to%20enquire%20about%20your%20products."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-primary"
+                        >
+                            Enquire on WhatsApp
+                        </a>
+
+                        <a href="index.html" class="btn btn-outline">
+                            Back to Home
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand-logo">
+                        <span class="brand-name">LET'S ESSENTIALS</span>
+                        <span class="brand-tagline">THE ART OF EXCELLENCE</span>
+                    </a>
+
+                    <p>
+                        Elevating everyday essentials through
+                        quality, precision and exceptional care.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Explore</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="products.html">Products</a>
+                    <a href="booking.html">Book Now</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Our Services</h4>
+
+                    <a href="services.html#auto-care">Automotive Detailing</a>
+                    <a href="services.html#vehicle-wash">Vehicle Wash</a>
+                    <a href="services.html#shoe-care">Shoe Care</a>
+                    <a href="services.html#carpet-care">Carpet Care</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Get in Touch</h4>
+
+                    <a
+                        href="https://wa.me/26777044869"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        +267 770 44869
+                    </a>
+
+                    <a href="mailto:letsibogomarumoloa@gmail.com">
+                        Email Us
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Instagram
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span> Let's Essentials.
+                    All rights reserved.
+                </p>
+
+                <p>Designed for excellence.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+        href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20would%20like%20to%20make%20an%20enquiry."
+        class="floating-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Let's Essentials on WhatsApp"
+    >
+        <span class="whatsapp-icon">✆</span>
+    </a>
+
+
+</body>
+</html>
