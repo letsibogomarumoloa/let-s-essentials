@@ -1,0 +1,1197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Let's Essentials | Premium Auto Care & Lifestyle</title>
+
+    <meta name="description" content="Experience premium automotive detailing, vehicle care, shoe cleaning, carpet care and lifestyle essentials with Let's Essentials in Botswana. Book your service today.">
+
+    <meta name="keywords" content="Let's Essentials, car wash Botswana, car detailing Gaborone, ceramic coating Botswana, shoe cleaning, carpet cleaning, automotive care">
+
+    <meta name="author" content="Let's Essentials">
+
+    <meta name="theme-color" content="#0B0B0B">
+
+    <meta property="og:title" content="Let's Essentials | Elevated Care. Exceptional Finish.">
+
+    <meta property="og:description" content="Premium automotive care, detailing and lifestyle essentials in Botswana.">
+
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =========================================
+         PAGE LOADER
+    ========================================== -->
+
+    <div class="page-loader" id="pageLoader" aria-hidden="true">
+        <div class="loader-content">
+            <span class="loader-brand">LET'S ESSENTIALS</span>
+            <span class="loader-line"></span>
+            <span class="loader-caption">PREPARING YOUR EXPERIENCE</span>
+        </div>
+    </div>
+
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR
+    ========================================== -->
+
+    <div class="announcement-bar">
+
+        <p>
+            ELEVATED CARE.
+            <span>EXCEPTIONAL FINISH.</span>
+        </p>
+
+    </div>
+
+
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+
+    <header class="site-header" id="siteHeader">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="brand-logo" aria-label="Let's Essentials Home">
+
+                <span class="brand-main">LET'S</span>
+
+                <span class="brand-sub">ESSENTIALS</span>
+
+            </a>
+
+
+            <nav class="main-navigation" id="mainNavigation" aria-label="Main navigation">
+
+                <a href="index.html" class="nav-link active">Home</a>
+
+                <a href="services.html" class="nav-link">Services</a>
+
+                <a href="products.html" class="nav-link">Products</a>
+
+                <a href="#about" class="nav-link">Our Experience</a>
+
+                <a href="#contact" class="nav-link">Contact</a>
+
+                <a href="booking.html" class="nav-booking-button">
+                    BOOK NOW
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </nav>
+
+
+            <button
+                class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNavigation"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         CINEMATIC HERO
+    ========================================== -->
+
+    <main>
+
+        <section class="hero-section" id="home">
+
+            <div class="hero-video-wrapper">
+
+                <video
+                    class="hero-video"
+                    id="heroVideo"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="assets/images/hero-poster.jpg"
+                    aria-hidden="true"
+                >
+
+                    <source
+                        src="assets/videos/hero-detailing.mp4"
+                        type="video/mp4"
+                    >
+
+                </video>
+
+            </div>
+
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="hero-content container">
+
+                <div class="hero-eyebrow reveal">
+
+                    <span class="gold-line"></span>
+
+                    <span>PREMIUM CARE. REDEFINED.</span>
+
+                </div>
+
+
+                <h1 class="hero-title reveal">
+
+                    Elevate Every
+                    <span>Detail.</span>
+
+                </h1>
+
+
+                <p class="hero-description reveal">
+
+                    From immaculate automotive finishes to everyday
+                    essentials, experience a standard of care that
+                    goes beyond the ordinary.
+
+                </p>
+
+
+                <div class="hero-actions reveal">
+
+                    <a href="booking.html" class="button button-gold">
+
+                        BOOK YOUR EXPERIENCE
+
+                        <span aria-hidden="true">↗</span>
+
+                    </a>
+
+
+                    <a href="services.html" class="button button-outline">
+
+                        EXPLORE SERVICES
+
+                    </a>
+
+                </div>
+
+
+                <div class="hero-location reveal">
+
+                    <span class="location-dot"></span>
+
+                    <span>BOTSWANA</span>
+
+                    <span class="location-divider">/</span>
+
+                    <span>YOUR CARE. OUR STANDARD.</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO VIDEO CONTROLS -->
+
+            <div class="hero-media-controls">
+
+                <button
+                    type="button"
+                    class="media-control"
+                    id="heroVideoToggle"
+                    aria-label="Pause background video"
+                >
+
+                    <span id="videoToggleIcon">Ⅱ</span>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="media-control music-toggle"
+                    id="musicToggle"
+                    aria-label="Enable background music"
+                    aria-pressed="false"
+                >
+
+                    <span class="music-icon">♫</span>
+
+                    <span id="musicToggleText">SOUND OFF</span>
+
+                </button>
+
+            </div>
+
+
+            <div class="hero-scroll-indicator">
+
+                <span>SCROLL TO DISCOVER</span>
+
+                <span class="scroll-line"></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             BRAND INTRODUCTION
+        ========================================== -->
+
+        <section class="brand-introduction section-padding" id="about">
+
+            <div class="container brand-intro-grid">
+
+                <div class="brand-intro-left reveal">
+
+                    <span class="section-eyebrow">
+
+                        THE LET'S ESSENTIALS EXPERIENCE
+
+                    </span>
+
+
+                    <h2 class="section-title">
+
+                        Not Just Care.
+
+                        <span>A Statement.</span>
+
+                    </h2>
+
+                </div>
+
+
+                <div class="brand-intro-right reveal">
+
+                    <p class="intro-text">
+
+                        At Let's Essentials, we believe that the
+                        difference lies in the details.
+
+                    </p>
+
+
+                    <p class="body-text">
+
+                        Whether it's restoring the brilliance of your
+                        vehicle, refreshing your favourite footwear,
+                        or sourcing the essentials you desire, we bring
+                        precision, quality and care into every experience.
+
+                    </p>
+
+
+                    <a href="services.html" class="text-link">
+
+                        DISCOVER OUR SERVICES
+
+                        <span aria-hidden="true">→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             FEATURED SERVICES
+        ========================================== -->
+
+        <section class="featured-services section-padding" id="featuredServices">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <span class="section-eyebrow">
+
+                            OUR SIGNATURE SERVICES
+
+                        </span>
+
+
+                        <h2 class="section-title">
+
+                            Care Without
+                            <span>Compromise.</span>
+
+                        </h2>
+
+                    </div>
+
+
+                    <a href="services.html" class="text-link desktop-link">
+
+                        VIEW ALL SERVICES
+
+                        <span aria-hidden="true">→</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="services-grid">
+
+
+                    <!-- SERVICE 01 -->
+
+                    <article class="service-card reveal">
+
+                        <a
+                            href="services.html#ceramic-coating"
+                            class="service-card-image"
+                            aria-label="Explore ceramic coating"
+                        >
+
+                            <img
+                                src="assets/images/service-ceramic-coating.jpg"
+                                alt="Professional ceramic coating on a luxury vehicle"
+                                loading="lazy"
+                            >
+
+                            <span class="service-card-number">01</span>
+
+                            <span class="service-image-arrow">↗</span>
+
+                        </a>
+
+
+                        <div class="service-card-content">
+
+                            <span class="service-category">
+
+                                AUTOMOTIVE DETAILING
+
+                            </span>
+
+
+                            <h3>Ceramic Coating</h3>
+
+
+                            <p>
+
+                                A premium protective finish designed
+                                to enhance your vehicle's brilliance.
+
+                            </p>
+
+
+                            <div class="service-card-footer">
+
+                                <span class="service-price">
+
+                                    From <strong>P2,500</strong>
+
+                                </span>
+
+
+                                <a href="booking.html?service=ceramic-coating">
+
+                                    BOOK SERVICE ↗
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SERVICE 02 -->
+
+                    <article class="service-card reveal">
+
+                        <a
+                            href="services.html#vehicle-wash"
+                            class="service-card-image"
+                            aria-label="Explore vehicle washing"
+                        >
+
+                            <img
+                                src="assets/images/service-car-wash.jpg"
+                                alt="Premium vehicle wash and detailing"
+                                loading="lazy"
+                            >
+
+                            <span class="service-card-number">02</span>
+
+                            <span class="service-image-arrow">↗</span>
+
+                        </a>
+
+
+                        <div class="service-card-content">
+
+                            <span class="service-category">
+
+                                VEHICLE CARE
+
+                            </span>
+
+
+                            <h3>Vehicle Wash</h3>
+
+
+                            <p>
+
+                                Refresh your vehicle with a thorough,
+                                professional cleaning experience.
+
+                            </p>
+
+
+                            <div class="service-card-footer">
+
+                                <span class="service-price">
+
+                                    From <strong>P80</strong>
+
+                                </span>
+
+
+                                <a href="booking.html?service=small-car-wash">
+
+                                    BOOK SERVICE ↗
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SERVICE 03 -->
+
+                    <article class="service-card reveal">
+
+                        <a
+                            href="services.html#shoe-care"
+                            class="service-card-image"
+                            aria-label="Explore shoe cleaning"
+                        >
+
+                            <img
+                                src="assets/images/service-shoe-care.jpg"
+                                alt="Professional shoe cleaning and restoration"
+                                loading="lazy"
+                            >
+
+                            <span class="service-card-number">03</span>
+
+                            <span class="service-image-arrow">↗</span>
+
+                        </a>
+
+
+                        <div class="service-card-content">
+
+                            <span class="service-category">
+
+                                LIFESTYLE CARE
+
+                            </span>
+
+
+                            <h3>Shoe Care</h3>
+
+
+                            <p>
+
+                                Restore freshness and give your
+                                favourite footwear the care it deserves.
+
+                            </p>
+
+
+                            <div class="service-card-footer">
+
+                                <span class="service-price">
+
+                                    From <strong>P60</strong>
+
+                                </span>
+
+
+                                <a href="booking.html?service=shoe-wash">
+
+                                    BOOK SERVICE ↗
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <div class="mobile-services-link reveal">
+
+                    <a href="services.html" class="button button-outline">
+
+                        EXPLORE ALL SERVICES
+
+                        <span aria-hidden="true">→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CINEMATIC TRANSFORMATION SECTION
+        ========================================== -->
+
+        <section class="transformation-section">
+
+            <div class="transformation-video-wrapper">
+
+                <video
+                    class="transformation-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="assets/images/transformation-poster.jpg"
+                    aria-hidden="true"
+                >
+
+                    <source
+                        src="assets/videos/transformation.mp4"
+                        type="video/mp4"
+                    >
+
+                </video>
+
+            </div>
+
+
+            <div class="transformation-overlay"></div>
+
+
+            <div class="container transformation-content reveal">
+
+                <span class="section-eyebrow">
+
+                    THE ART OF DETAILING
+
+                </span>
+
+
+                <h2 class="section-title">
+
+                    Precision in Every Move.
+
+                    <span>Perfection in Every Finish.</span>
+
+                </h2>
+
+
+                <p>
+
+                    Witness the transformation.
+                    Experience the difference.
+
+                </p>
+
+
+                <a href="services.html" class="button button-gold">
+
+                    EXPLORE THE EXPERIENCE
+
+                    <span aria-hidden="true">↗</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             SERVICE COLLECTION
+        ========================================== -->
+
+        <section class="service-collections section-padding">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <span class="section-eyebrow">
+
+                            MORE THAN AUTOMOTIVE CARE
+
+                        </span>
+
+
+                        <h2 class="section-title">
+
+                            Essentials for
+                            <span>Every Standard.</span>
+
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="collection-grid">
+
+
+                    <!-- AUTO CARE -->
+
+                    <a href="services.html#auto-care" class="collection-card reveal">
+
+                        <img
+                            src="assets/images/collection-auto-care.jpg"
+                            alt="Premium automotive detailing"
+                            loading="lazy"
+                        >
+
+                        <div class="collection-overlay"></div>
+
+
+                        <div class="collection-content">
+
+                            <span>01 / AUTOMOTIVE</span>
+
+                            <h3>Auto Care</h3>
+
+                            <p>Protect. Restore. Elevate.</p>
+
+                            <span class="collection-arrow">↗</span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- SHOE CARE -->
+
+                    <a href="services.html#shoe-care" class="collection-card reveal">
+
+                        <img
+                            src="assets/images/collection-shoe-care.jpg"
+                            alt="Premium footwear cleaning and care"
+                            loading="lazy"
+                        >
+
+                        <div class="collection-overlay"></div>
+
+
+                        <div class="collection-content">
+
+                            <span>02 / LIFESTYLE</span>
+
+                            <h3>Shoe Care</h3>
+
+                            <p>Freshness in Every Step.</p>
+
+                            <span class="collection-arrow">↗</span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- CARPET CARE -->
+
+                    <a href="services.html#carpet-care" class="collection-card reveal">
+
+                        <img
+                            src="assets/images/collection-carpet-care.jpg"
+                            alt="Professional carpet cleaning service"
+                            loading="lazy"
+                        >
+
+                        <div class="collection-overlay"></div>
+
+
+                        <div class="collection-content">
+
+                            <span>03 / HOME ESSENTIALS</span>
+
+                            <h3>Carpet Care</h3>
+
+                            <p>Renew Your Everyday Spaces.</p>
+
+                            <span class="collection-arrow">↗</span>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- SUBSCRIPTIONS -->
+
+                    <a href="services.html#subscriptions" class="collection-card reveal">
+
+                        <img
+                            src="assets/images/collection-membership.jpg"
+                            alt="Premium monthly automotive care subscription"
+                            loading="lazy"
+                        >
+
+                        <div class="collection-overlay"></div>
+
+
+                        <div class="collection-content">
+
+                            <span>04 / MEMBERSHIP</span>
+
+                            <h3>Monthly Care</h3>
+
+                            <p>Consistency Meets Excellence.</p>
+
+                            <span class="collection-arrow">↗</span>
+
+                        </div>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PRODUCT SPOTLIGHT
+        ========================================== -->
+
+        <section class="product-spotlight section-padding" id="products">
+
+            <div class="container product-spotlight-grid">
+
+
+                <div class="product-spotlight-image reveal">
+
+                    <img
+                        src="assets/images/product-spotlight.jpg"
+                        alt="Premium smartphone available through Let's Essentials"
+                        loading="lazy"
+                    >
+
+
+                    <div class="product-image-caption">
+
+                        <span>THE ESSENTIALS COLLECTION</span>
+
+                        <span>01 / PRODUCT SPOTLIGHT</span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-spotlight-content reveal">
+
+                    <span class="section-eyebrow">
+
+                        BEYOND CARE
+
+                    </span>
+
+
+                    <h2 class="section-title">
+
+                        Your Essentials.
+
+                        <span>Our Commitment.</span>
+
+                    </h2>
+
+
+                    <p class="body-text">
+
+                        Discover more with Let's Essentials.
+
+                        From sought-after smartphones to lifestyle
+                        products, we help you source the essentials
+                        you desire.
+
+                    </p>
+
+
+                    <p class="body-text">
+
+                        Simply enquire about your preferred product
+                        and let us assist you with your order.
+
+                    </p>
+
+
+                    <a href="products.html" class="button button-gold">
+
+                        EXPLORE PRODUCTS
+
+                        <span aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             BRAND STATEMENT
+        ========================================== -->
+
+        <section class="brand-statement section-padding">
+
+            <div class="container brand-statement-content reveal">
+
+                <span class="section-eyebrow">
+
+                    THE LET'S ESSENTIALS STANDARD
+
+                </span>
+
+
+                <h2>
+
+                    Every Detail Matters.
+
+                    <span>Every Experience Counts.</span>
+
+                </h2>
+
+
+                <p>
+
+                    Exceptional care isn't an extra.
+                    It's the standard.
+
+                </p>
+
+
+                <div class="brand-statement-decoration">
+
+                    <span></span>
+
+                    <span>LET'S ESSENTIALS</span>
+
+                    <span></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             BOOKING CTA
+        ========================================== -->
+
+        <section class="booking-cta-section">
+
+            <div class="container booking-cta-container reveal">
+
+                <div class="booking-cta-content">
+
+                    <span class="section-eyebrow">
+
+                        YOUR NEXT EXPERIENCE STARTS HERE
+
+                    </span>
+
+
+                    <h2 class="section-title">
+
+                        Ready for a
+                        <span>Higher Standard?</span>
+
+                    </h2>
+
+
+                    <p>
+
+                        Let us take care of the details.
+                        Your next appointment is just a click away.
+
+                    </p>
+
+
+                    <a href="booking.html" class="button button-gold">
+
+                        BOOK YOUR SERVICE
+
+                        <span aria-hidden="true">↗</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="booking-cta-decoration">
+
+                    <span>LE</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer" id="contact">
+
+        <div class="container">
+
+
+            <div class="footer-main">
+
+
+                <!-- FOOTER BRAND -->
+
+                <div class="footer-brand-column">
+
+                    <a href="index.html" class="brand-logo footer-logo">
+
+                        <span class="brand-main">LET'S</span>
+
+                        <span class="brand-sub">ESSENTIALS</span>
+
+                    </a>
+
+
+                    <p class="footer-brand-description">
+
+                        Premium care.
+                        Exceptional experiences.
+                        A standard beyond the ordinary.
+
+                    </p>
+
+
+                    <span class="footer-location">
+
+                        BOTSWANA
+
+                    </span>
+
+                </div>
+
+
+                <!-- FOOTER NAVIGATION -->
+
+                <div class="footer-column">
+
+                    <h3>EXPLORE</h3>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="services.html">Our Services</a>
+
+                    <a href="products.html">Our Products</a>
+
+                    <a href="booking.html">Book an Appointment</a>
+
+                </div>
+
+
+                <!-- FOOTER SERVICES -->
+
+                <div class="footer-column">
+
+                    <h3>OUR SERVICES</h3>
+
+                    <a href="services.html#auto-care">Auto Care</a>
+
+                    <a href="services.html#vehicle-wash">Vehicle Wash</a>
+
+                    <a href="services.html#shoe-care">Shoe Care</a>
+
+                    <a href="services.html#carpet-care">Carpet Care</a>
+
+                    <a href="services.html#subscriptions">Monthly Subscriptions</a>
+
+                </div>
+
+
+                <!-- FOOTER CONTACT -->
+
+                <div class="footer-column footer-contact-column">
+
+                    <h3>GET IN TOUCH</h3>
+
+
+                    <a
+                        href="https://wa.me/26777044869"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        WhatsApp
+
+                    </a>
+
+
+                    <a href="tel:+26777044869">
+
+                        +267 770 44869
+
+                    </a>
+
+
+                    <a href="mailto:letsibogomarumoloa@gmail.com">
+
+                        Email Us
+
+                    </a>
+
+
+                    <a href="booking.html">
+
+                        Book Your Experience ↗
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © <span id="currentYear">2026</span>
+                    LET'S ESSENTIALS.
+                    ALL RIGHTS RESERVED.
+
+                </p>
+
+
+                <p class="footer-bottom-tagline">
+
+                    ELEVATED CARE. EXCEPTIONAL FINISH.
+
+                </p>
+
+
+                <a href="#home" class="back-to-top" aria-label="Back to top">
+
+                    BACK TO TOP ↑
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         FLOATING WHATSAPP BUTTON
+    ========================================== -->
+
+    <a
+        href="https://wa.me/26777044869?text=Hello%20Let%27s%20Essentials.%20I%20would%20like%20to%20make%20an%20enquiry."
+        class="floating-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Let's Essentials on WhatsApp"
+    >
+
+        <span class="whatsapp-icon" aria-hidden="true">
+
+            ☎
+
+        </span>
+
+        <span class="whatsapp-label">
+
+            LET'S TALK
+
+        </span>
+
+    </a>
+
+
+    <!-- =========================================
+         BACKGROUND MUSIC
+    ========================================== -->
+
+    <audio
+        id="backgroundMusic"
+        loop
+        preload="none"
+    >
+
+        <source
+            src="assets/audio/lets-essentials-amapiano.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+
+</body>
+</html>
