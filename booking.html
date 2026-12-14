@@ -1,0 +1,916 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book an Appointment | Let's Essentials</title>
+    <meta name="description" content="Book your Let's Essentials appointment. Select a service, provide your details and send your booking request through WhatsApp.">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/booking.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <span class="loader-logo">LET'S ESSENTIALS</span>
+            <span class="loader-line"></span>
+        </div>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+
+            <a href="index.html" class="brand-logo">
+                <span class="brand-name">LET'S ESSENTIALS</span>
+                <span class="brand-tagline">THE ART OF EXCELLENCE</span>
+            </a>
+
+            <button
+                class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNavigation"
+                type="button"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="mainNavigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="products.html">Products</a>
+                <a href="booking.html" class="active">Book Now</a>
+                <a href="index.html#contact" class="nav-contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- BOOKING HERO -->
+        <section class="page-hero booking-hero">
+
+            <div class="page-hero-background">
+                <img
+                    src="assets/images/service-car-wash.jpg"
+                    alt="Professional vehicle care"
+                >
+            </div>
+
+            <div class="page-hero-overlay"></div>
+
+            <div class="container page-hero-content reveal">
+
+                <span class="eyebrow">YOUR EXPERIENCE BEGINS HERE</span>
+
+                <h1>
+                    Let's make<br>
+                    <span>it exceptional.</span>
+                </h1>
+
+                <p>
+                    Tell us what you need. Choose your preferred
+                    appointment details and send us your booking request.
+                </p>
+
+                <a href="#booking-form-section" class="btn btn-primary">
+                    Start Your Booking
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING INTRODUCTION -->
+        <section class="section booking-introduction">
+
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <span class="eyebrow">A SIMPLE PROCESS</span>
+
+                    <h2>
+                        Your time matters.<br>
+                        <span>We've made booking simple.</span>
+                    </h2>
+
+                    <p>
+                        Complete the booking details below.
+                        Your request will be sent directly to
+                        our WhatsApp team for confirmation.
+                    </p>
+
+                </div>
+
+                <div class="booking-process-grid reveal">
+
+                    <div class="booking-process-item">
+                        <span class="process-number">01</span>
+                        <h3>Choose</h3>
+                        <p>Select the service you need.</p>
+                    </div>
+
+                    <div class="booking-process-item">
+                        <span class="process-number">02</span>
+                        <h3>Personalise</h3>
+                        <p>Provide your details and preferences.</p>
+                    </div>
+
+                    <div class="booking-process-item">
+                        <span class="process-number">03</span>
+                        <h3>Confirm</h3>
+                        <p>Send your request through WhatsApp.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING FORM -->
+        <section class="section booking-form-section" id="booking-form-section">
+
+            <div class="container booking-layout">
+
+                <!-- FORM INTRODUCTION -->
+                <div class="booking-sidebar reveal">
+
+                    <span class="eyebrow">APPOINTMENT REQUEST</span>
+
+                    <h2>
+                        Let's take care<br>
+                        <span>of the details.</span>
+                    </h2>
+
+                    <p>
+                        Complete the form and our team will
+                        get back to you to confirm availability
+                        and any additional requirements.
+                    </p>
+
+
+                    <div class="booking-sidebar-details">
+
+                        <div class="booking-detail-item">
+                            <span class="booking-detail-icon">01</span>
+
+                            <div>
+                                <h4>Direct Communication</h4>
+                                <p>
+                                    Your booking request goes
+                                    straight to our WhatsApp.
+                                </p>
+                            </div>
+                        </div>
+
+
+                        <div class="booking-detail-item">
+                            <span class="booking-detail-icon">02</span>
+
+                            <div>
+                                <h4>Flexible Service Options</h4>
+                                <p>
+                                    Choose between dropping off
+                                    your item or requesting a house call.
+                                </p>
+                            </div>
+                        </div>
+
+
+                        <div class="booking-detail-item">
+                            <span class="booking-detail-icon">03</span>
+
+                            <div>
+                                <h4>Manual Confirmation</h4>
+                                <p>
+                                    We will confirm your preferred
+                                    appointment directly with you.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="booking-contact-card">
+                        <span class="eyebrow">NEED ASSISTANCE?</span>
+
+                        <h3>Let's talk.</h3>
+
+                        <a
+                            href="https://wa.me/26777044869"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            +267 770 44869 ↗
+                        </a>
+
+                        <a href="mailto:letsibogomarumoloa@gmail.com">
+                            letsibogomarumoloa@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- FORM -->
+                <div class="booking-form-wrapper reveal">
+
+                    <div class="booking-form-heading">
+
+                        <span class="eyebrow">BOOKING DETAILS</span>
+
+                        <h3>Complete your request</h3>
+
+                        <p>
+                            Fields marked with * are required.
+                        </p>
+
+                    </div>
+
+
+                    <form id="bookingForm" novalidate>
+
+                        <!-- SECTION 01 -->
+                        <div class="form-section">
+
+                            <div class="form-section-heading">
+                                <span>01</span>
+
+                                <div>
+                                    <h4>Service Selection</h4>
+                                    <p>What would you like us to take care of?</p>
+                                </div>
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="bookingService">
+                                    Select a Service *
+                                </label>
+
+                                <select
+                                    id="bookingService"
+                                    name="service"
+                                    required
+                                >
+                                    <option value="">Choose a service</option>
+
+                                    <optgroup label="Automotive Detailing">
+
+                                        <option value="Ceramic Coating">
+                                            Ceramic Coating — P2,500
+                                        </option>
+
+                                        <option value="Full Violet">
+                                            Full Violet — P850–P1,500
+                                        </option>
+
+                                        <option value="Engine Cleaning">
+                                            Engine Cleaning — P350
+                                        </option>
+
+                                        <option value="Glazing">
+                                            Glazing — P600–P1,200
+                                        </option>
+
+                                        <option value="Interior Steaming">
+                                            Interior Steaming — P380
+                                        </option>
+
+                                        <option value="Headlight Restoration">
+                                            Headlight Restoration — P380
+                                        </option>
+
+                                        <option value="Polish Wax + Car Wash">
+                                            Polish Wax + Car Wash — P350
+                                        </option>
+
+                                    </optgroup>
+
+
+                                    <optgroup label="Vehicle Wash">
+
+                                        <option value="Small Car Wash">
+                                            Small Car Wash — P80
+                                        </option>
+
+                                        <option value="Large Bus Wash">
+                                            Large Bus Wash — P200
+                                        </option>
+
+                                        <option value="7-Seater Wash">
+                                            7-Seater Wash — P120
+                                        </option>
+
+                                        <option value="Sprinter Wash">
+                                            Sprinter Wash — P150
+                                        </option>
+
+                                        <option value="Van & SUV Wash">
+                                            Van & SUV Wash — P120
+                                        </option>
+
+                                    </optgroup>
+
+
+                                    <optgroup label="Other Services">
+
+                                        <option value="Shoe Wash">
+                                            Shoe Wash — P60
+                                        </option>
+
+                                        <option value="Carpet Wash">
+                                            Carpet Wash — P150–P300
+                                        </option>
+
+                                        <option value="Monthly Subscription">
+                                            Monthly Subscription — P250–P800
+                                        </option>
+
+                                    </optgroup>
+
+
+                                    <option value="Other / Custom Enquiry">
+                                        Other / Custom Enquiry
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group" id="bookingQuantityGroup">
+
+                                <label for="bookingQuantity">
+                                    Number of Items / Vehicles
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="bookingQuantity"
+                                    name="quantity"
+                                    min="1"
+                                    max="50"
+                                    value="1"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="bookingDescription">
+                                    Additional Service Details
+                                </label>
+
+                                <textarea
+                                    id="bookingDescription"
+                                    name="description"
+                                    rows="3"
+                                    placeholder="Tell us more about what you need..."
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SECTION 02 -->
+                        <div class="form-section">
+
+                            <div class="form-section-heading">
+
+                                <span>02</span>
+
+                                <div>
+                                    <h4>Your Details</h4>
+                                    <p>How can we reach you?</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="customerName">
+                                    Full Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="customerName"
+                                    name="name"
+                                    placeholder="Enter your full name"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+
+                                    <label for="customerPhone">
+                                        Phone Number *
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="customerPhone"
+                                        name="phone"
+                                        placeholder="+267 7XX XXXXX"
+                                        autocomplete="tel"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="customerEmail">
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="customerEmail"
+                                        name="email"
+                                        placeholder="name@example.com"
+                                        autocomplete="email"
+                                    >
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SECTION 03 -->
+                        <div class="form-section">
+
+                            <div class="form-section-heading">
+
+                                <span>03</span>
+
+                                <div>
+                                    <h4>Appointment Preferences</h4>
+                                    <p>When would you prefer your service?</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+
+                                    <label for="bookingDate">
+                                        Preferred Date *
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        id="bookingDate"
+                                        name="date"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="bookingTime">
+                                        Preferred Time *
+                                    </label>
+
+                                    <select
+                                        id="bookingTime"
+                                        name="time"
+                                        required
+                                    >
+                                        <option value="">Choose a time</option>
+
+                                        <option value="08:00">08:00</option>
+                                        <option value="09:00">09:00</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="11:00">11:00</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="15:00">15:00</option>
+                                        <option value="16:00">16:00</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Preferred Service Arrangement *
+                                </label>
+
+                                <div class="booking-option-grid">
+
+                                    <label class="booking-option">
+
+                                        <input
+                                            type="radio"
+                                            name="serviceLocation"
+                                            value="Drop-off"
+                                            required
+                                            checked
+                                        >
+
+                                        <span class="booking-option-content">
+
+                                            <span class="booking-option-icon">01</span>
+
+                                            <span>
+                                                <strong>Drop-off</strong>
+                                                <small>Bring your item to us.</small>
+                                            </span>
+
+                                        </span>
+
+                                    </label>
+
+
+                                    <label class="booking-option">
+
+                                        <input
+                                            type="radio"
+                                            name="serviceLocation"
+                                            value="House Call"
+                                            required
+                                        >
+
+                                        <span class="booking-option-content">
+
+                                            <span class="booking-option-icon">02</span>
+
+                                            <span>
+                                                <strong>House Call</strong>
+                                                <small>Request service at your location.</small>
+                                            </span>
+
+                                        </span>
+
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- HOUSE CALL ADDRESS -->
+                            <div class="form-group" id="houseCallAddressGroup" hidden>
+
+                                <label for="houseCallAddress">
+                                    House Call Address *
+                                </label>
+
+                                <textarea
+                                    id="houseCallAddress"
+                                    name="address"
+                                    rows="3"
+                                    placeholder="Enter your area, location and any useful directions..."
+                                ></textarea>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="bookingNotes">
+                                    Additional Notes
+                                </label>
+
+                                <textarea
+                                    id="bookingNotes"
+                                    name="notes"
+                                    rows="3"
+                                    placeholder="Anything else we should know?"
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRICE NOTICE -->
+                        <div class="booking-price-notice">
+
+                            <span class="price-notice-icon">i</span>
+
+                            <p>
+                                Prices are quoted in Botswana pula (BWP).
+                                Final pricing and appointment availability
+                                will be confirmed by our team.
+                            </p>
+
+                        </div>
+
+
+                        <!-- TERMS -->
+                        <div class="booking-terms">
+
+                            <label class="booking-checkbox">
+
+                                <input
+                                    type="checkbox"
+                                    id="bookingAgreement"
+                                    name="agreement"
+                                    required
+                                >
+
+                                <span>
+                                    I confirm that the information provided
+                                    is accurate and understand that this is
+                                    a booking request, not a confirmed appointment.
+                                </span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- SUBMIT -->
+                        <button
+                            type="submit"
+                            class="btn btn-primary btn-full booking-submit-button"
+                            id="bookingSubmitButton"
+                        >
+                            Send Booking Request via WhatsApp
+                            <span>↗</span>
+                        </button>
+
+
+                        <p class="booking-form-disclaimer">
+                            Submitting this form opens WhatsApp with your
+                            booking details. Your appointment is only
+                            confirmed once our team responds.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="section booking-faq-section">
+
+            <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <span class="eyebrow">A LITTLE CLARITY</span>
+
+                    <h2>
+                        Before you<br>
+                        <span>make your booking.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="booking-faq-grid reveal">
+
+                    <article class="booking-faq-item">
+
+                        <h3>Is my appointment confirmed immediately?</h3>
+
+                        <p>
+                            No. Your submission sends a booking request
+                            to our WhatsApp. Our team will communicate
+                            with you to confirm availability.
+                        </p>
+
+                    </article>
+
+
+                    <article class="booking-faq-item">
+
+                        <h3>Can I request a house call?</h3>
+
+                        <p>
+                            Yes. Select the house-call option and
+                            provide your location. The team will
+                            confirm whether the arrangement is possible.
+                        </p>
+
+                    </article>
+
+
+                    <article class="booking-faq-item">
+
+                        <h3>Can I enquire about multiple services?</h3>
+
+                        <p>
+                            Yes. Select one main service and explain
+                            any additional requirements in the notes.
+                            You can also contact the team directly.
+                        </p>
+
+                    </article>
+
+
+                    <article class="booking-faq-item">
+
+                        <h3>What if I need a service not listed?</h3>
+
+                        <p>
+                            Choose Other / Custom Enquiry and describe
+                            what you need in the additional details field.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="section booking-cta-section">
+
+            <div class="container">
+
+                <div class="booking-cta reveal">
+
+                    <span class="eyebrow">WE'RE HERE TO HELP</span>
+
+                    <h2>
+                        Exceptional care<br>
+                        <span>starts with a conversation.</span>
+                    </h2>
+
+                    <p>
+                        Have a question before booking?
+                        Our team is just a message away.
+                    </p>
+
+                    <a
+                        href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20have%20a%20question%20about%20making%20a%20booking."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        Chat with Us
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="brand-logo">
+                        <span class="brand-name">LET'S ESSENTIALS</span>
+                        <span class="brand-tagline">THE ART OF EXCELLENCE</span>
+                    </a>
+
+                    <p>
+                        Elevating everyday essentials through
+                        quality, precision and exceptional care.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Explore</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="products.html">Products</a>
+                    <a href="booking.html">Book Now</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Our Services</h4>
+
+                    <a href="services.html#auto-care">Automotive Detailing</a>
+                    <a href="services.html#vehicle-wash">Vehicle Wash</a>
+                    <a href="services.html#shoe-care">Shoe Care</a>
+                    <a href="services.html#carpet-care">Carpet Care</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>Get in Touch</h4>
+
+                    <a
+                        href="https://wa.me/26777044869"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        +267 770 44869
+                    </a>
+
+                    <a href="mailto:letsibogomarumoloa@gmail.com">
+                        Email Us
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Instagram
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span> Let's Essentials.
+                    All rights reserved.
+                </p>
+
+                <p>Designed for excellence.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a
+        href="https://wa.me/26777044869?text=Hello%20Let's%20Essentials.%20I%20would%20like%20to%20make%20an%20enquiry."
+        class="floating-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Let's Essentials on WhatsApp"
+    >
+        <span class="whatsapp-icon">✆</span>
+    </a>
+
+
+</body>
+</html>
